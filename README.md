@@ -71,7 +71,7 @@ Some programmers write code to build things. I write code to solve things — th
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://zverts.com">Zverts</a></h3>
-      <img src="https://img.shields.io/badge/status-in%20development-7aa2f7?style=flat-square&labelColor=1a1b27" />
+      <img src="https://img.shields.io/badge/status-active-7aa2f7?style=flat-square&labelColor=1a1b27" />
       <br/><br/>
       Gamified learning platform that turns YouTube playlists into structured courses — XP, streaks, badges, AI tutor, leaderboards, and certificates.
       <br/><br/>
